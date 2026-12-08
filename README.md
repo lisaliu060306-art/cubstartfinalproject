@@ -221,7 +221,7 @@ cubstartfinalproject/
 ```
 
 ## 😀 Teammates
-Lisa Liu (webpage interface), Travis Mitchell(backend integration), Daniel Duo & Kay Beecher(javascript interactivity)
+Lisa Liu (webpage interface), Travis Mitchell(backend integration), Daniel Duong & Kay Beecher(javascript interactivity)
 
 ## 🌱 What's Next
 
